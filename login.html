@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Jua Kali Connect</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <h2>Jua Kali <span>Connect</span></h2>
+
+    </div>
+
+    <nav>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="artisans.html">Find Artisan</a></li>
+
+            <li><a href="training.html">Training</a></li>
+
+            <li><a href="pricing.html">Pricing</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <div class="nav-buttons">
+
+        <a href="login.html" class="btn-outline active">
+
+            Login
+
+        </a>
+
+        <a href="register-artisan.html" class="btn-primary">
+
+            Join as Artisan
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<section class="auth-section">
+
+    <div class="auth-card">
+
+        <h1>Welcome Back</h1>
+
+        <p>
+
+            Login to continue using Jua Kali Connect.
+
+        </p>
+
+        <form>
+
+            <input
+                type="email"
+                placeholder="Email Address"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required
+            >
+
+            <label class="checkbox">
+
+                <input
+                    type="checkbox"
+                    onclick="togglePassword()"
+                >
+
+                Show Password
+
+            </label>
+
+            <button
+                type="submit"
+                class="btn-primary">
+
+                Login
+
+            </button>
+
+        </form>
+
+        <p class="auth-link">
+
+            Don't have an account?
+
+            <a href="register-customer.html">
+
+                Register Here
+
+            </a>
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+
+            <h3>Jua Kali Connect</h3>
+
+            <p>
+
+                Empowering artisans across Kenya.
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>Quick Links</h4>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="artisans.html">Find Artisan</a></li>
+
+                <li><a href="pricing.html">Pricing</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h4>Contact</h4>
+
+            <p>info@juakaliconnect.co.ke</p>
+
+            <p>+254 700 123 456</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 Jua Kali Connect.
+        All Rights Reserved.
+
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+
+function togglePassword(){
+
+    const password=document.getElementById("password");
+
+    if(password.type==="password"){
+
+        password.type="text";
+
+    }
+
+    else{
+
+        password.type="password";
+
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>

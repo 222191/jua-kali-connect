@@ -2,29 +2,25 @@
 <html lang="en">
 
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Find Artisan | Jua Kali Connect</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
-
 </head>
 
-<body class="light-page">
-
+<body>
 
 <header class="navbar">
 
 <div class="logo">
-Jua Kali Connect
+<h2>Jua Kali <span>Connect</span></h2>
 </div>
 
 <nav>
@@ -32,11 +28,10 @@ Jua Kali Connect
 <ul class="nav-links">
 
 <li><a href="index.html">Home</a></li>
-
-<li><a href="artisans.html">Find Artisan</a></li>
-
+<li><a href="artisans.html" class="active">Find Artisan</a></li>
+<li><a href="training.html">Training</a></li>
+<li><a href="pricing.html">Pricing</a></li>
 <li><a href="about.html">About</a></li>
-
 <li><a href="contact.html">Contact</a></li>
 
 </ul>
@@ -45,185 +40,230 @@ Jua Kali Connect
 
 <div class="buttons">
 
-<a href="login.html" class="btn-outline">
-Login
+<a href="login.html" class="btn-outline">Login</a>
+
+<a href="register-artisan.html" class="btn-primary">
+Join as Artisan
 </a>
 
 </div>
 
 </header>
 
-
-
 <section class="page-hero">
 
-<h1>
-Find Skilled Artisans
-</h1>
+<h1>Find Skilled Artisans</h1>
 
 <p>
-Browse trusted professionals.
+Browse verified professionals from across Kenya.
 </p>
 
 </section>
 
-
-
-<section class="search-area">
+<section class="search-box">
 
 <input
 type="text"
-placeholder="Search artisan..."
+placeholder="Search artisan or location..."
 >
 
+<select>
+
+<option>All Categories</option>
+<option>Carpentry</option>
+<option>Electrical</option>
+<option>Plumbing</option>
+<option>Tailoring</option>
+<option>Painting</option>
+<option>Mechanics</option>
+
+</select>
+
 <button class="btn-primary">
-
 Search
-
 </button>
 
 </section>
 
-
-
 <section class="artisan-grid">
 
-
 <div class="artisan-card">
 
-<h2>
-John Kamau
-</h2>
+<img src="images/Capentry.jpeg" alt="Carpenter">
+
+<div class="artisan-content">
+
+<h3>Mary Wanjiku</h3>
+
+<p class="trade">Carpenter</p>
+
+<p class="location">📍 Nairobi</p>
+
+<p class="rating">★★★★★</p>
+
+<p class="verified">✔ Verified</p>
 
 <p>
-Carpenter
+Furniture, wardrobes, roofing and home repairs.
 </p>
 
-<p>
-★★★★★
-</p>
-
-<a
-href="artisan-profile.html"
-class="btn-primary">
-
+<a href="artisan-profile.html" class="btn-primary">
 View Profile
-
 </a>
 
 </div>
 
-
+</div>
 
 <div class="artisan-card">
 
-<h2>
-Grace Akinyi
-</h2>
+<img src="images/Electrical Work.jpeg" alt="Electrician">
+
+<div class="artisan-content">
+
+<h3>Kevin Otieno</h3>
+
+<p class="trade">Electrician</p>
+
+<p class="location">📍 Kisumu</p>
+
+<p class="rating">★★★★★</p>
+
+<p class="verified">✔ Verified</p>
 
 <p>
-Tailor
+House wiring, CCTV installation and maintenance.
 </p>
 
-<p>
-★★★★★
-</p>
-
-<a
-href="artisan-profile.html"
-class="btn-primary">
-
+<a href="artisan-profile.html" class="btn-primary">
 View Profile
-
 </a>
 
 </div>
 
-
+</div>
 
 <div class="artisan-card">
 
-<h2>
-Kevin Otieno
-</h2>
+<img src="images/plumbing.jpg" alt="Plumber">
+
+<div class="artisan-content">
+
+<h3>Peter Mwangi</h3>
+
+<p class="trade">Plumber</p>
+
+<p class="location">📍 Nakuru</p>
+
+<p class="rating">★★★★☆</p>
+
+<p class="verified">✔ Verified</p>
 
 <p>
-Electrician
+Pipe installation, repairs and water systems.
 </p>
 
-<p>
-★★★★☆
-</p>
-
-<a
-href="artisan-profile.html"
-class="btn-primary">
-
+<a href="artisan-profile.html" class="btn-primary">
 View Profile
-
 </a>
 
 </div>
 
-
+</div>
 
 <div class="artisan-card">
 
-<h2>
-Mary Njeri
-</h2>
+<img src="images/Tailors.jpeg" alt="Tailor">
+
+<div class="artisan-content">
+
+<h3>Grace Akinyi</h3>
+
+<p class="trade">Tailor</p>
+
+<p class="location">📍 Nairobi</p>
+
+<p class="rating">★★★★★</p>
+
+<p class="verified">✔ Verified</p>
 
 <p>
-Welder
+School uniforms, dresses and alterations.
 </p>
 
-<p>
-★★★★★
-</p>
-
-<a
-href="artisan-profile.html"
-class="btn-primary">
-
+<a href="artisan-profile.html" class="btn-primary">
 View Profile
-
 </a>
 
 </div>
 
+</div>
+
+<div class="artisan-card">
+
+<img src="images/Painter.jpeg" alt="Painter">
+
+<div class="artisan-content">
+
+<h3>David Mwangi</h3>
+
+<p class="trade">Painter</p>
+
+<p class="location">📍 Kiambu</p>
+
+<p class="rating">★★★★★</p>
+
+<p class="verified">✔ Verified</p>
+
+<p>
+Interior and exterior painting.
+</p>
+
+<a href="artisan-profile.html" class="btn-primary">
+View Profile
+</a>
+
+</div>
+
+</div>
+
+<div class="artisan-card">
+
+<img src="images/Welding.jpg" alt="Welder">
+
+<div class="artisan-content">
+
+<h3>James Kiptoo</h3>
+
+<p class="trade">Welder</p>
+
+<p class="location">📍 Eldoret</p>
+
+<p class="rating">★★★★★</p>
+
+<p class="verified">✔ Verified</p>
+
+<p>
+Metal fabrication, gates and windows.
+</p>
+
+<a href="artisan-profile.html" class="btn-primary">
+View Profile
+</a>
+
+</div>
+
+</div>
 
 </section>
-
-
-
-<section class="cta-light">
-
-<h2>
-
-Want to join as an artisan?
-
-</h2>
-
-<a
-href="register-artisan.html"
-class="btn-primary">
-
-Register
-
-</a>
-
-</section>
-
-
 
 <footer>
 
 <p>
-© 2026 Jua Kali Connect
+© 2026 Jua Kali Connect | All Rights Reserved
 </p>
 
 </footer>
-
 
 <script src="script.js"></script>
 

@@ -1,64 +1,337 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
 
-<title>Create Customer Account</title>
+    <meta charset="UTF-8">
 
-<link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Inter:wght@400&display=swap" rel="stylesheet">
+    <title>Create Customer Account | Jua Kali Connect</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
-<body class="light-page">
+<body>
 
-<section class="form-page">
 
-<form class="form-card">
 
-<h1>
+<header class="navbar">
 
-Create Account
+    <div class="logo">
 
-</h1>
+        <h2>Jua Kali <span>Connect</span></h2>
 
-<input
-type="text"
-placeholder="Full Name"
-required
->
+    </div>
 
-<input
-type="email"
-placeholder="Email"
-required
->
+    <nav>
 
-<input
-type="password"
-placeholder="Password"
-required
->
+        <ul class="nav-links">
 
-<input
-type="password"
-placeholder="Confirm Password"
-required
->
+            <li><a href="index.html">Home</a></li>
 
-<button
-class="btn-primary">
+            <li><a href="artisans.html">Find Artisan</a></li>
 
-Register
+            <li><a href="training.html">Training</a></li>
 
-</button>
+            <li><a href="pricing.html">Pricing</a></li>
 
-</form>
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <div class="nav-buttons">
+
+        <a href="login.html" class="btn-outline">
+
+            Login
+
+        </a>
+
+        <a href="register-artisan.html" class="btn-primary">
+
+            Join as Artisan
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<section class="page-hero">
+
+    <h1>Create Your Customer Account</h1>
+
+    <p>
+
+        Register to discover, compare and book trusted artisans across Kenya.
+
+    </p>
 
 </section>
 
+
+
+<section class="auth-section">
+
+    <div class="auth-card">
+
+        <h2>Customer Registration</h2>
+
+        <p>
+
+            Join thousands of customers already using Jua Kali Connect.
+
+        </p>
+
+        <form>
+
+            <input
+                type="text"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Email Address"
+                required
+            >
+
+            <input
+                type="tel"
+                placeholder="Phone Number"
+                required
+            >
+
+            <input
+                type="text"
+                placeholder="County / Town"
+                required
+            >
+
+            <input
+                type="password"
+                id="customerPassword"
+                placeholder="Create Password"
+                required
+            >
+
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm Password"
+                required
+            >
+
+            <label class="checkbox">
+
+                <input
+                    type="checkbox"
+                    onclick="toggleCustomerPassword()"
+                >
+
+                Show Passwords
+
+            </label>
+
+            <button
+                type="submit"
+                class="btn-primary">
+
+                Create Account
+
+            </button>
+
+        </form>
+
+        <p class="auth-link">
+
+            Already have an account?
+
+            <a href="login.html">
+
+                Login Here
+
+            </a>
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<section class="features">
+
+    <h2>Why Register?</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+
+            <h3>🔍 Find Trusted Artisans</h3>
+
+            <p>
+
+                Search verified professionals by trade, location and ratings.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <h3>📅 Easy Booking</h3>
+
+            <p>
+
+                Request quotations and book services in just a few clicks.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <h3>⭐ Leave Reviews</h3>
+
+            <p>
+
+                Rate artisans and help others make informed decisions.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="cta">
+
+    <h2>
+
+        Ready to Find Your Artisan?
+
+    </h2>
+
+    <p>
+
+        Join Jua Kali Connect today and connect with skilled professionals near you.
+
+    </p>
+
+    <a href="artisans.html" class="btn-light">
+
+        Browse Artisans
+
+    </a>
+
+</section>
+
+
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+
+            <h3>Jua Kali Connect</h3>
+
+            <p>
+
+                Connecting skilled artisans with customers across Kenya.
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>Quick Links</h4>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="artisans.html">Find Artisan</a></li>
+
+                <li><a href="pricing.html">Pricing</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h4>Contact</h4>
+
+            <p>info@juakaliconnect.co.ke</p>
+
+            <p>+254 700 123 456</p>
+
+            <p>Nairobi, Kenya</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 Jua Kali Connect. All Rights Reserved.
+
+    </p>
+
+</footer>
+
 <script src="script.js"></script>
+
+<script>
+
+function toggleCustomerPassword(){
+
+    const password=document.getElementById("customerPassword");
+    const confirm=document.getElementById("confirmPassword");
+
+    if(password.type==="password"){
+
+        password.type="text";
+        confirm.type="text";
+
+    }
+
+    else{
+
+        password.type="password";
+        confirm.type="password";
+
+    }
+
+}
+
+</script>
 
 </body>
 

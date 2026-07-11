@@ -1,69 +1,322 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
 
-<title>Register Artisan</title>
+    <meta charset="UTF-8">
 
-<link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Inter:wght@400&display=swap" rel="stylesheet">
+    <title>Register as an Artisan | Jua Kali Connect</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
-<body class="light-page">
+<body>
 
-<section class="form-page">
 
-<form class="form-card">
 
-<h1>
+<header class="navbar">
 
-Join as Artisan
+    <div class="logo">
 
-</h1>
+        <h2>Jua Kali <span>Connect</span></h2>
 
-<input
-type="text"
-placeholder="Full Name"
-required
->
+    </div>
 
-<input
-type="email"
-placeholder="Email"
-required
->
+    <nav>
 
-<input
-type="text"
-placeholder="Skill"
-required
->
+        <ul class="nav-links">
 
-<input
-type="tel"
-placeholder="Phone Number"
-required
->
+            <li><a href="index.html">Home</a></li>
 
-<textarea
-placeholder="Describe Your Experience"
-rows="5"
-></textarea>
+            <li><a href="artisans.html">Find Artisan</a></li>
 
-<button
-class="btn-primary">
+            <li><a href="training.html">Training</a></li>
 
-Register
+            <li><a href="pricing.html">Pricing</a></li>
 
-</button>
+            <li><a href="about.html">About</a></li>
 
-</form>
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <div class="nav-buttons">
+
+        <a href="login.html" class="btn-outline">
+
+            Login
+
+        </a>
+
+        <a href="register-artisan.html" class="btn-primary">
+
+            Join as Artisan
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<section class="page-hero">
+
+    <h1>Become a Verified Artisan</h1>
+
+    <p>
+
+        Join Kenya's growing digital marketplace and reach more customers.
+
+    </p>
 
 </section>
 
+
+
+<section class="auth-section">
+
+    <div class="auth-card">
+
+        <h2>Create Artisan Account</h2>
+
+        <form>
+
+            <input
+                type="text"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Email Address"
+                required
+            >
+
+            <input
+                type="tel"
+                placeholder="Phone Number"
+                required
+            >
+
+            <select required>
+
+                <option value="">Select Your Trade</option>
+
+                <option>Carpenter</option>
+
+                <option>Electrician</option>
+
+                <option>Plumber</option>
+
+                <option>Welder</option>
+
+                <option>Painter</option>
+
+                <option>Tailor</option>
+
+                <option>Mechanic</option>
+
+            </select>
+
+            <input
+                type="text"
+                placeholder="County"
+                required
+            >
+
+            <textarea
+                rows="5"
+                placeholder="Tell customers about your experience..."
+                required
+            ></textarea>
+
+            <input
+                type="password"
+                id="artisanPassword"
+                placeholder="Create Password"
+                required
+            >
+
+            <label class="checkbox">
+
+                <input
+                    type="checkbox"
+                    onclick="toggleArtisanPassword()"
+                >
+
+                Show Password
+
+            </label>
+
+            <button
+                type="submit"
+                class="btn-primary">
+
+                Register as Artisan
+
+            </button>
+
+        </form>
+
+        <p class="auth-link">
+
+            Already have an account?
+
+            <a href="login.html">
+
+                Login
+
+            </a>
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<section class="features">
+
+    <h2>Why Join Jua Kali Connect?</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+
+            <h3>👥 More Customers</h3>
+
+            <p>
+
+                Get discovered by people looking for skilled artisans across Kenya.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <h3>⭐ Verified Profile</h3>
+
+            <p>
+
+                Build trust with customers through a verified artisan profile.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <h3>📈 Grow Your Business</h3>
+
+            <p>
+
+                Receive more bookings and grow your income online.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+
+            <h3>Jua Kali Connect</h3>
+
+            <p>
+
+                Empowering skilled artisans throughout Kenya.
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>Quick Links</h4>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="artisans.html">Find Artisan</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h4>Contact</h4>
+
+            <p>info@juakaliconnect.co.ke</p>
+
+            <p>+254 700 123 456</p>
+
+            <p>Nairobi, Kenya</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 Jua Kali Connect. All Rights Reserved.
+
+    </p>
+
+</footer>
+
 <script src="script.js"></script>
+
+<script>
+
+function toggleArtisanPassword(){
+
+    const password=document.getElementById("artisanPassword");
+
+    if(password.type==="password"){
+
+        password.type="text";
+
+    }
+
+    else{
+
+        password.type="password";
+
+    }
+
+}
+
+</script>
 
 </body>
 

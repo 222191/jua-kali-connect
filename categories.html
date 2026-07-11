@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trade Details | Jua Kali Connect</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">
+<h2>Jua Kali <span>Connect</span></h2>
+</div>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="artisans.html">Find Artisan</a></li>
+<li><a href="training.html">Training</a></li>
+<li><a href="pricing.html">Pricing</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<div class="buttons">
+
+<a href="login.html" class="btn-outline">Login</a>
+
+<a href="register-artisan.html" class="btn-primary">
+Join as Artisan
+</a>
+
+</div>
+
+</header>
+
+
+<section class="category-hero">
+
+<img id="tradeImage" src="" alt="Trade">
+
+<h1 id="tradeTitle"></h1>
+
+<p id="tradeDescription"></p>
+
+</section>
+
+
+<section class="services-list">
+
+<h2>Services Offered</h2>
+
+<ul id="tradeServices"></ul>
+
+</section>
+
+
+<section class="cta">
+
+<h2>Need this service?</h2>
+
+<p>Browse verified artisans in your area.</p>
+
+<a href="artisans.html" class="btn-primary">
+Find an Artisan
+</a>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Jua Kali Connect | All Rights Reserved</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+
+const data = {
+
+carpentry:{
+
+title:"Carpentry",
+
+image:"images/Capentry.jpeg",
+
+description:"Professional carpenters build, repair and install wooden furniture, cabinets, roofing, wardrobes and office fittings using quality craftsmanship.",
+
+services:[
+"Furniture Making",
+"Kitchen Cabinets",
+"Wardrobes",
+"Roofing",
+"Doors",
+"Office Furniture"
+]
+
+},
+
+electrical:{
+
+title:"Electrical",
+
+image:"images/Electrical Work.jpeg",
+
+description:"Certified electricians safely install, repair and maintain electrical systems for homes, offices and businesses.",
+
+services:[
+"House Wiring",
+"Lighting Installation",
+"Circuit Repairs",
+"Solar Installation",
+"Generator Installation",
+"Electrical Maintenance"
+]
+
+},
+
+plumbing:{
+
+title:"Plumbing",
+
+image:"images/plumbing.jpg",
+
+description:"Reliable plumbers install and repair water systems, drainage, sinks, bathrooms and water tanks.",
+
+services:[
+"Leak Repair",
+"Water Tank Installation",
+"Pipe Installation",
+"Bathroom Fittings",
+"Toilet Repair",
+"Drain Cleaning"
+]
+
+},
+
+tailoring:{
+
+title:"Tailoring",
+
+image:"images/Tailors.jpeg",
+
+description:"Experienced tailors design, sew and alter clothing for men, women, schools and businesses.",
+
+services:[
+"Custom Suits",
+"Dresses",
+"School Uniforms",
+"Curtains",
+"Alterations",
+"Repairs"
+]
+
+},
+
+painting:{
+
+title:"Painting",
+
+image:"images/Painter.jpeg",
+
+description:"Professional painters provide interior and exterior painting services with durable finishes.",
+
+services:[
+"Interior Painting",
+"Exterior Painting",
+"Decorative Painting",
+"Office Painting",
+"Wall Finishing"
+]
+
+},
+
+welding:{
+
+title:"Welding",
+
+image:"images/Welding.jpg",
+
+description:"Expert welders fabricate and repair steel structures, gates, windows, grills and metal furniture.",
+
+services:[
+"Steel Doors",
+"Gates",
+"Windows",
+"Balconies",
+"Metal Furniture",
+"Fabrication"
+]
+
+},
+
+mechanics:{
+
+title:"Mechanics",
+
+image:"images/Mechanics.jpeg",
+
+description:"Qualified mechanics diagnose, service and repair all types of vehicles using modern equipment.",
+
+services:[
+"Engine Repair",
+"Car Servicing",
+"Brake Repair",
+"Diagnostics",
+"Oil Change",
+"Battery Replacement"
+]
+
+}
+
+};
+
+const params = new URLSearchParams(window.location.search);
+
+const type = params.get("type");
+
+const trade = data[type];
+
+if(trade){
+
+document.getElementById("tradeTitle").textContent=trade.title;
+
+document.getElementById("tradeDescription").textContent=trade.description;
+
+document.getElementById("tradeImage").src=trade.image;
+
+document.getElementById("tradeImage").alt=trade.title;
+
+let html="";
+
+trade.services.forEach(service=>{
+
+html+=`<li>${service}</li>`;
+
+});
+
+document.getElementById("tradeServices").innerHTML=html;
+
+}
+
+</script>
+
+</body>
+
+</html>

@@ -3,49 +3,65 @@
 
 <head>
 
-<meta charset="UTF-8">
+    <meta charset="UTF-8">
 
-<meta
-name="viewport"
-content="width=device-width, initial-scale=1.0"
->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>
-Booking | Jua Kali Connect
-</title>
+    <title>Book an Artisan | Jua Kali Connect</title>
 
-<link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
-<body class="light-page">
+<body>
+
 
 
 <header class="navbar">
 
-<div class="logo">
-Jua Kali Connect
-</div>
+    <div class="logo">
 
-<nav>
+        <h2>Jua Kali <span>Connect</span></h2>
 
-<ul class="nav-links">
+    </div>
 
-<li><a href="index.html">Home</a></li>
+    <nav>
 
-<li><a href="artisans.html">
-Find Artisan
-</a></li>
+        <ul class="nav-links">
 
-<li><a href="contact.html">
-Contact
-</a></li>
+            <li><a href="index.html">Home</a></li>
 
-</ul>
+            <li><a href="artisans.html">Find Artisan</a></li>
 
-</nav>
+            <li><a href="training.html">Training</a></li>
+
+            <li><a href="pricing.html">Pricing</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <div class="nav-buttons">
+
+        <a href="login.html" class="btn-outline">Login</a>
+
+        <a href="register-artisan.html" class="btn-primary">
+
+            Join as Artisan
+
+        </a>
+
+    </div>
 
 </header>
 
@@ -53,63 +69,164 @@ Contact
 
 <section class="page-hero">
 
-<h1>
-Booking Request
-</h1>
+    <h1>Book an Artisan</h1>
 
-<p>
+    <p>
 
-Submit your quotation request
+        Fill in the details below and request a quotation from a verified artisan.
 
-</p>
+    </p>
 
 </section>
 
 
 
-<section class="form-page">
+<section class="auth-section">
 
-<form class="form-card">
+    <div class="auth-card">
 
-<input
-type="text"
-placeholder="Full Name"
-required
->
+        <h2>Booking Request</h2>
 
-<input
-type="email"
-placeholder="Email"
-required
->
+        <form id="bookingForm">
 
-<input
-type="text"
-placeholder="Service Needed"
-required
->
+            <input
+                type="text"
+                placeholder="Full Name"
+                required
+            >
 
-<input
-type="date"
-required
->
+            <input
+                type="email"
+                placeholder="Email Address"
+                required
+            >
 
-<textarea
-rows="5"
-placeholder="Describe your request"
-required
-></textarea>
+            <input
+                type="tel"
+                placeholder="Phone Number"
+                required
+            >
+
+            <select required>
+
+                <option value="">Select Service</option>
+
+                <option>Carpentry</option>
+
+                <option>Electrical</option>
+
+                <option>Plumbing</option>
+
+                <option>Painting</option>
+
+                <option>Tailoring</option>
+
+                <option>Mechanics</option>
+
+                <option>Welding</option>
+
+            </select>
+
+            <input
+                type="text"
+                placeholder="Location"
+                required
+            >
+
+            <input
+                type="date"
+                required
+            >
+
+            <textarea
+                rows="6"
+                placeholder="Describe the work you need done..."
+                required
+            ></textarea>
+
+            <button
+                type="submit"
+                class="btn-primary">
+
+                Submit Booking
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
 
 
-<button
-type="submit"
-class="btn-primary">
 
-Submit Booking
+<section class="features">
 
-</button>
+    <h2>How It Works</h2>
 
-</form>
+    <div class="feature-grid">
+
+        <div class="feature-card">
+
+            <h3>1️⃣ Submit Request</h3>
+
+            <p>
+
+                Fill out the booking form with your project details.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <h3>2️⃣ Receive Quotes</h3>
+
+            <p>
+
+                Verified artisans review your request and send quotations.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <h3>3️⃣ Hire the Best</h3>
+
+            <p>
+
+                Compare ratings and prices before choosing an artisan.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="cta">
+
+    <h2>
+
+        Need Help Choosing?
+
+    </h2>
+
+    <p>
+
+        Browse our verified artisans before submitting a booking request.
+
+    </p>
+
+    <a href="artisans.html" class="btn-light">
+
+        View Artisans
+
+    </a>
 
 </section>
 
@@ -117,7 +234,59 @@ Submit Booking
 
 <footer>
 
-© 2026 Jua Kali Connect
+    <div class="footer-content">
+
+        <div>
+
+            <h3>Jua Kali Connect</h3>
+
+            <p>
+
+                Connecting skilled artisans with customers throughout Kenya.
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>Quick Links</h4>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="artisans.html">Find Artisan</a></li>
+
+                <li><a href="training.html">Training</a></li>
+
+                <li><a href="pricing.html">Pricing</a></li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h4>Contact</h4>
+
+            <p>info@juakaliconnect.co.ke</p>
+
+            <p>+254 700 123 456</p>
+
+            <p>Nairobi, Kenya</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 Jua Kali Connect. All Rights Reserved.
+
+    </p>
 
 </footer>
 

@@ -3,53 +3,58 @@
 
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Contact | Jua Kali Connect</title>
+    <title>Contact | Jua Kali Connect</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
-<body class="light-page">
+<body>
 
 
 <header class="navbar">
 
-<div class="logo">
-Jua Kali Connect
-</div>
+    <div class="logo">
+        <h2>Jua Kali <span>Connect</span></h2>
+    </div>
 
-<nav>
+    <nav>
 
-<ul class="nav-links">
+        <ul class="nav-links">
 
-<li><a href="index.html">Home</a></li>
+            <li><a href="index.html">Home</a></li>
 
-<li><a href="artisans.html">Find Artisan</a></li>
+            <li><a href="artisans.html">Find Artisan</a></li>
 
-<li><a href="about.html">About</a></li>
+            <li><a href="training.html">Training</a></li>
 
-<li><a href="contact.html">Contact</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
 
-</ul>
+            <li><a href="about.html">About</a></li>
 
-</nav>
+            <li><a href="contact.html" class="active">Contact</a></li>
 
-<div class="buttons">
+        </ul>
 
-<a href="login.html" class="btn-outline">
-Login
-</a>
+    </nav>
 
-</div>
+    <div class="nav-buttons">
+
+        <a href="login.html" class="btn-outline">Login</a>
+
+        <a href="register-artisan.html" class="btn-primary">
+            Join as Artisan
+        </a>
+
+    </div>
 
 </header>
 
@@ -57,60 +62,154 @@ Login
 
 <section class="page-hero">
 
-<h1>Contact Us</h1>
+    <h1>Contact Us</h1>
 
-<p>
-We would love to hear from you.
-</p>
+    <p>
+
+        We'd love to hear from you.
+        Send us your questions, feedback or partnership enquiries.
+
+    </p>
+
+</section>
+
+
+<section class="contact-section">
+
+    <div class="contact-info">
+
+        <h2>Get In Touch</h2>
+
+        <p>
+
+            Our support team is available to help artisans
+            and customers throughout Kenya.
+
+        </p>
+
+        <div class="contact-item">
+
+            <h3>Email</h3>
+
+            <p>info@juakaliconnect.co.ke</p>
+
+        </div>
+
+        <div class="contact-item">
+
+            <h3>Phone</h3>
+
+            <p>+254 700 123 456</p>
+
+        </div>
+
+        <div class="contact-item">
+
+            <h3>Location</h3>
+
+            <p>Nairobi, Kenya</p>
+
+        </div>
+
+        <div class="contact-item">
+
+            <h3>Working Hours</h3>
+
+            <p>Monday - Friday</p>
+
+            <p>8:00 AM - 5:00 PM</p>
+
+        </div>
+
+    </div>
+
+    <!-- CONTACT FORM -->
+
+    <div class="contact-form">
+
+        <h2>Send a Message</h2>
+
+        <form>
+
+            <input
+                type="text"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Email Address"
+                required
+            >
+
+            <input
+                type="text"
+                placeholder="Subject"
+            >
+
+            <textarea
+                rows="6"
+                placeholder="Write your message..."
+                required
+            ></textarea>
+
+            <button
+                type="submit"
+                class="btn-primary">
+
+                Send Message
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<section class="map-section">
+
+    <h2>Find Us</h2>
+
+    <p>
+
+        Nairobi, Kenya
+
+    </p>
+
+    <div class="map-placeholder">
+
+        📍 Google Map Placeholder
+
+    </div>
 
 </section>
 
 
 
-<section class="contact-container">
+<section class="cta">
 
-<div class="contact-info">
+    <h2>
 
-<h2>Get In Touch</h2>
+        Ready to Hire a Skilled Artisan?
 
-<p>Email: info@juakaliconnect.com</p>
+    </h2>
 
-<p>Phone: +254 700 000 000</p>
+    <p>
 
-<p>Location: Nairobi, Kenya</p>
+        Browse hundreds of verified professionals today.
 
-</div>
+    </p>
 
+    <a
+        href="artisans.html"
+        class="btn-light">
 
-<form class="contact-form">
+        Find an Artisan
 
-<input
-type="text"
-placeholder="Your Name"
-required
->
-
-<input
-type="email"
-placeholder="Email Address"
-required
->
-
-<textarea
-rows="6"
-placeholder="Message"
-required
-></textarea>
-
-<button
-class="btn-primary"
-type="submit">
-
-Send Message
-
-</button>
-
-</form>
+    </a>
 
 </section>
 
@@ -118,9 +217,61 @@ Send Message
 
 <footer>
 
-<p>
-© 2026 Jua Kali Connect
-</p>
+    <div class="footer-content">
+
+        <div>
+
+            <h3>Jua Kali Connect</h3>
+
+            <p>
+
+                Connecting skilled artisans with customers
+                across Kenya.
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>Quick Links</h4>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="artisans.html">Find Artisan</a></li>
+
+                <li><a href="pricing.html">Pricing</a></li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h4>Contact</h4>
+
+            <p>info@juakaliconnect.co.ke</p>
+
+            <p>+254 700 123 456</p>
+
+            <p>Nairobi, Kenya</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 Jua Kali Connect.
+        All Rights Reserved.
+
+    </p>
 
 </footer>
 
